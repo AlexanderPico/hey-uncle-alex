@@ -1,1 +1,1 @@
-globalThis.HUA_POSTCARD = {"slug":"2026-12-18-muse","title":"Postcard from 2046","blurb":"Salvador, Brazil","year":2046,"thumb":"postcard/art/2026-12-18-muse.thumb.jpg"};
+globalThis.HUA_POSTCARD = {"slug":"2026-12-19-glm-5-3","title":"Postcard from 2039","blurb":"High alpine meadow, Colorado","year":2039,"thumb":"postcard/art/2026-12-19-glm-5-3.thumb.jpg"};
