@@ -10,7 +10,7 @@ globalThis.HUA_PROJECTS = [
     emoji: "🐾",
     icon: "assets/moss-card.png",
     blurb: "Take Moss for a walk. Watch a fox, make a print at the mill and find out which animals share a tune.",
-    tags: ["animals", "adventure", "10+"],
+    tags: ["animals", "adventure", "game"],
     status: "live",
     url: "https://moss.aimeelex.com/",
   },
