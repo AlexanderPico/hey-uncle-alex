@@ -5,6 +5,16 @@
 //           "hidden" -> not shown at all (kept here so it is easy to bring back)
 globalThis.HUA_PROJECTS = [
   {
+    id: "moss",
+    title: "A Window for Moss",
+    emoji: "🐾",
+    icon: "assets/moss-card.png",
+    blurb: "Take Moss for a walk. Watch a fox, make a print at the mill and find out which animals share a tune.",
+    tags: ["animals", "adventure", "10+"],
+    status: "live",
+    url: "https://moss.aimeelex.com/",
+  },
+  {
     id: "homonym-game",
     title: "Homonym Game",
     emoji: "🔤",
