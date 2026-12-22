@@ -8,7 +8,7 @@ globalThis.HUA_PROJECTS = [
     id: "moss",
     title: "A Window for Moss",
     emoji: "🐾",
-    icon: "assets/moss-card.png",
+    icon: "assets/moss-sprite.png",
     blurb: "Take Moss for a walk. Watch a fox, make a print at the mill and find out which animals share a tune.",
     tags: ["animals", "adventure", "game"],
     status: "live",
